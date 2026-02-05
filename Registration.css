@@ -1,0 +1,94 @@
+
+
+
+
+.registration-container {
+    margin-left: 320px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  width: 380px;
+}
+
+.registration-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.registration-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.registration-container input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.registration-container input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.registration-container button {
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.registration-container button:hover {
+  background-color: #2563eb;
+}
+
+.registration-container .login-link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.registration-container .login-link a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.registration-container .login-link a:hover {
+  text-decoration: underline;
+}
+.password-box {
+  position: relative;
+  width: 100%;
+}
+
+.password-box input {
+  width: 100%;
+  padding: 14px 40px 14px 14px; /* right space for eye */
+  border-radius: 12px;
+  border: 1px solid #cfd6e4;
+  font-size: 16px;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}

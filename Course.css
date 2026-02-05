@@ -1,0 +1,187 @@
+/* ================= GENERAL PAGE STYLING ================= */
+.course-page {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* ================= ADMIN ADD COURSE CARD ================= */
+.add-course-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.add-course-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.add-course-card .card-title h3 {
+  margin-bottom: 5px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.add-course-card .card-title .sub-text {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.add-course-card input,
+.add-course-card textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s all;
+}
+
+.add-course-card input:focus,
+.add-course-card textarea:focus {
+  border-color: #4a90e2;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s all;
+}
+
+.add-btn:hover {
+  background-color: #357ab8;
+}
+
+/* ================= COURSE LIST HEADER ================= */
+.all-course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.all-course-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.view-all {
+  font-size: 14px;
+  color: #4a90e2;
+  cursor: pointer;
+  transition: 0.2s all;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}
+
+/* ================= COURSE CARD ================= */
+.courses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.course-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.2s all;
+}
+
+.course-item:hover {
+  transform: translateY(-2px);
+}
+
+.course-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.course-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #eaf1fb;
+  color: #4a90e2;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.course-top h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.course-top span {
+  display: block;
+  font-size: 13px;
+  color: #888;
+}
+
+.course-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.course-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* STUDENT SELECT BUTTON */
+.selectbtn {
+  flex: 1;
+  padding: 10px;
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s all;
+  font-size: 14px;
+}
+
+.selectbtn:hover {
+  background-color: #357ab8;
+}
+
+/* ADMIN DELETE BUTTON */
+.delbtn {
+  padding: 10px 15px;
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s all;
+  font-size: 14px;
+}
+
+.delbtn:hover {
+  background-color: #c0392b;
+}
